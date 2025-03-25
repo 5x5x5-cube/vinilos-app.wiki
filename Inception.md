@@ -6,5 +6,5 @@
 | HU02      | Consulta la informacion detallada de un album   | Como usuario visitante quiero ver el detalle de un album para ampliar informacion sobre el            | ||
 | HU03      | Consultar el listado de artistas   | Como usuario visitante quiero ver el listado de artistas para escoger los que mas me interesan            | ||
 | HU04      |Consultar la informacion detallada de un artista   | Como usuario visitante quiero ver el detalle de un artistapara ampliar informacion sobre el            | ||
-| HU05      | Consultar listado de coleccionista   | Como usuario visitante quiero ver el listado de coleccionistas para seleccionar el que mas me interese            | ||
-| HU06      | Consultar la informacion detallada de coleccionista   | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales       | ||
+| HU05      | Consultar listado de coleccionista   | Como usuario visitante quiero ver el listado de coleccionistas para seleccionar el que mas me interese            | rcarrascalc||
+| HU06      | Consultar la informacion detallada de coleccionista   | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales       | rcarrascalc||
