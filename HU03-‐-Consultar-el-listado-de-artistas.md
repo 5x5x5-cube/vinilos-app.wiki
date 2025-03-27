@@ -19,7 +19,7 @@
 | 3  | Implementar el repository para conectar el servicio                 |
 | 4  | Crear el ViewModel para consultar y exponer los datos a la UI                    |
 | 5  | Crear la pantalla de la lista de artistas                              |
-| 6  | Crear el componente para visualizar a cada artista  navegando desde la lista   |
+| 6  | Crear el componente para visualizar a cada artista navegando desde la lista (integrar navegacion)  |
 | 7| Manejar errores, exepciones y UI en diferentes pantallas                    |
 | 8| Agregar pruebas unitarias                                        |
 | 9| Agregar pruebas de integración       |
