@@ -13,15 +13,17 @@
 
 | #  | Tarea                                                                                             |
 |----|----------------------------------------------------------------------------------------------------|
-| 1  | Reutilizar o adaptar el modelo para el artista                                                    |
-| 2  | Crear la interfaz del servicio para obtener el detalle del artista                   |
-| 3  | Implementar función `getArtistById(id)` en `PerformerRepository`                                  |
-| 4  | Crear `ArtistDetailViewModel` para manejar la lógica y estados                                    |
-| 5  | Diseñar la pantalla `ArtistDetailScreen` en Jetpack Compose                                       |
-| 6  | Mostrar nombre, imagen y descripción del artista                                                  |
-| 8  | Manejar errores (404, conexión, etc.) con mensajes amigables                                      |
-| 9  | Permitir scroll si la descripción es extensa                                                      |
-| 10 | Agregar botón o navegación para volver al listado de artistas (HU03)                              |
-| 12 | Agregar prueba unitaria para `ArtistDetailViewModel`                                              |
-| 13 | Agregar prueba de integración para `ArtistDetailViewModel`                                        |
-| 14 | Agregar prueba end to end para el flujo de detalle de artista                                     |
+| 1  | Validar o extender el modelo de datos del artista si es necesario                                |
+| 2  | Crear el servicio y definir el método para obtener el artista por ID    |
+| 3  | Implementar el repository para conectar el servicio con la lógica de negocio                     |
+| 4  | Crear el ViewModel para consultar el artista y exponer los datos a la UI                         |
+| 5  | Manejar estados de carga, éxito y error en el ViewModel                                           |
+| 6  | Crear la pantalla de detalle del artista                                   |
+| 7  | Mostrar nombre, imagen y descripción del artista                                                  |
+| 8  | Permitir volver al listado de artistas (HU03) mediante navegación o botón                         |
+| 9  | Mostrar mensaje si ocurre un error al cargar el detalle del artista                              |
+| 10 | Validar que la UI funcione correctamente en diferentes tamaños de pantalla                       |
+| 11 | Agregar pruebas unitarias                                                                         |
+| 12 | Agregar pruebas de integración (ViewModel + Repository + Service)                                |
+| 13 | Agregar prueba end to end para verificar la visualización del detalle y retorno al listado       |
+
