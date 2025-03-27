@@ -11,17 +11,17 @@
 
 ### Tareas
 
-| #  | Tarea                                                                                       | Estado |
-|----|----------------------------------------------------------------------------------------------|--------|
-| 1  | Definir el modelo de datos `PerformerDTO`                                                    | ⬜      |
-| 2  | Crear la interfaz `PerformerService` con Retrofit (`GET /performers`)                        | ⬜      |
-| 3  | Implementar la clase `PerformerRepository`                                                   | ⬜      |
-| 4  | Crear el `ArtistListViewModel` y manejar estados (loading, éxito, error)                     | ⬜      |
-| 5  | Diseñar el componente de pantalla `ArtistListScreen` en Jetpack Compose                      | ⬜      |
-| 6  | Crear el componente `ArtistListItem` para mostrar cada artista (nombre + imagen)             | ⬜      |
-| 7  | Implementar la navegación hacia el detalle del artista (HU04)                                | ⬜      |
-| 8  | Mostrar mensaje si no se encuentran artistas                                                  | ⬜      |
-| 9  | Agregar indicador de carga mientras se consultan los datos                                   | ⬜      |
-| 10 | Manejar errores de red y mostrar mensaje amigable                                             | ⬜      |
-| 11 | Validar que el diseño sea responsive y soporte modo oscuro                                    | ⬜      |
-| 12 | Agregar prueba unitaria o de integración para el `ArtistListViewModel`                       | ⬜      |
+| #  | Tareas                                                                                       |
+|----|----------------------------------------------------------------------------------------------|
+| 1  | Definir el modelo de datos `PerformerDTO`                                                    |
+| 2  | Crear la interfaz `PerformerService` con Retrofit (`GET /performers`)                        |
+| 3  | Implementar la clase `PerformerRepository`                                                   |
+| 4  | Crear el `ArtistListViewModel` y manejar estados (loading, éxito, error)                     |
+| 5  | Diseñar el componente de pantalla `ArtistListScreen` en Jetpack Compose                      |
+| 6  | Crear el componente `ArtistListItem` para mostrar cada artista (nombre + imagen)             |
+| 7  | Implementar la navegación hacia el detalle del artista (HU04)                                |
+| 8  | Mostrar mensaje si no se encuentran artistas                                                  |
+| 9  | Agregar indicador de carga mientras se consultan los datos                                   |
+| 10 | Manejar errores de red y mostrar mensaje amigable                                             |
+| 11 | Validar que el diseño sea responsive y soporte modo oscuro                                    |
+| 12 | Agregar prueba unitaria o de integración para el `ArtistListViewModel`                       |
