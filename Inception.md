@@ -8,5 +8,5 @@
 | HU04      |[Consultar la informacion detallada de un artista](https://github.com/5x5x5-cube/vinilos-app/wiki/HU04-%E2%80%90-Consultar-la-informacion-detallada-de-un-artista)   | Como usuario visitante quiero ver el detalle de un artista para ampliar informacion sobre el            | Fabrizio Cucina || |
 | HU05      | Consultar listado de coleccionista   | Como usuario visitante quiero ver el listado de coleccionistas para seleccionar el que mas me interese            | rcarrascalc|| |
 | HU06      | Consultar la informacion detallada de coleccionista   | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales       | rcarrascalc|| |
-| HU07      | [Crear un album](Crear_un_album)  | Como coleccionista quiero agregar un album al listado       | Andrés Peña || |
+| HU07      | [Crear un album](HU07-‐-Crear-un-Album)  | Como coleccionista quiero agregar un album al listado       | Andrés Peña || |
 | HU08      | [Asociar tracks con un album](Asociar_tracks_con_un_album) | Como coleccionista quiero agregar tracks a un album para actualizar el catalogo       | Andrés Peña || |
