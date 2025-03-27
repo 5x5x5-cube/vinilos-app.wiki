@@ -1,31 +1,27 @@
-## Historia de Usuario
-
-| Campo                  | Detalle                                                                 |
+| Campo | Detalle |
 |------------------------|-------------------------------------------------------------------------|
-| **ID**| HU03                                                                   |
-| **Título**             | Consultar el listado de artistas                                          |
-| **Resumen**               | Como usuario visitante quiero ver el listado de artistas para escoger los que mas me interesan                                                    |
-| **Criterios de Aceptación** | 1. El listado debe mostrar el nombre y foto de cada artista. <br> 2. El listado debe estar ordenado alfabéticamente por defecto. <br> 3. El usuario debe poder hacer scroll para ver más artistas. <br> 4. El diseño debe adaptarse a diferentes tamaños de pantalla. <br> 5. Si no hay artistas disponibles, se debe mostrar un mensaje “No se encontraron artistas”. <br> 6. Al tocar un artista, debe redirigir a su vista de información detallada (HU04). |
-| **Flujo Principal**    | 1. El usuario abre la app. <br> 2. Navega a la sección de artistas. <br> 3. Visualiza la lista de artistas disponibles. <br> 4. Toca un artista para ver más información.                             |
-| **Diseño/UI**          | [Enlace al mockup o decir “No aplica”]                                  |
+| ID| HU08 |
+| Título | Asociar tracks con un álbum |
+| Resumen | Como usuario quiero poder agregar tracks a un álbum para actualizar el catálogo |
+| Criterios de Aceptación | 1. Datos requeridos del track: <br> - Nombre de la canción (obligatorio) <br> - Duración en formato "mm:ss" (obligatorio) <br><br> 2. Validaciones: <br> - El álbum al que se agregará el track debe existir <br> - El formato de duración debe ser válido <br><br> 3. Manejo de estados: <br> - Mostrar indicador de carga durante el proceso <br> - Mostrar mensaje de éxito al completar <br> - Mostrar mensajes de error específicos <br><br> 4. Interfaz de usuario: <br> - Botones de "Guardar" y "Cancelar" <br> - Validación en tiempo real |
+| Flujo Principal | 1. El usuario selecciona un álbum existente <br> 2. Accede a la sección de tracks del álbum <br> 3. Selecciona "Agregar track" <br> 4. Ingresa nombre y duración del track <br> 5. Guarda la información <br> 6. Recibe confirmación de éxito <br> 6. Es redirigido al detalle del album |
+| Diseño/UI | No aplica |
 
-### Tareas
-
-
-| #  | Tarea                                                                                      |
+Tareas
+| # | Tarea |
 |----|---------------------------------------------------------------------------------------------|
-| 1  | Crear el modelo de datos del artista                                                |
-| 2  | Crear el servicio y definir el método para obtener los artistas      |
-| 3  | Implementar el repository para conectar el servicio                 |
-| 4  | Crear el ViewModel para consultar y exponer los datos a la UI                    |
-| 5  | Manejar estados de carga, éxito y error en el ViewModel                                   |
-| 6  | Crear la pantalla de la lista de artistas                              |
-| 7  | Crear el componente para visualizar a cada artista     |
-| 8  | Conectar el evento de clic al detalle del artista (navegación hacia HU04)                 |
-| 9  | Mostrar mensaje si no se encuentran artistas                                               |
-| 10| Manejar errores y mostrar mensaje informativo si la API falla                             |
-| 11| Validar que la UI funcione correctamente en diferentes tamaños de pantalla  |
-| 12 | Agregar pruebas unitarias                                        |
-| 13| Agregar pruebas de integración (ViewModel + Repository + Service)        |
-| 14| Agregar prueba end to end para verificar la carga y navegación desde la UI                |
-
+| 1 | Crear el modelo de datos Track para la app móvil |
+| 2 | Implementar el servicio para comunicación con los endpoints de tracks |
+| 3 | Crear el ViewModel para manejar la lógica de tracks |
+| 4 | Diseñar e implementar el formulario de creación de tracks |
+| 5 | Implementar la validación del formato de duración |
+| 6 | Crear la vista de listado de tracks por álbum |
+| 7 | Implementar la funcionalidad de edición de tracks |
+| 8 | Implementar la funcionalidad de eliminación de tracks |
+| 9 | Agregar confirmación antes de eliminar tracks |
+| 10 | Implementar el manejo de errores y mensajes de feedback |
+| 11 | Crear la navegación entre álbum y sus tracks |
+| 12 | Agregar pruebas unitarias para validaciones de tracks |
+| 13 | Agregar pruebas de integración con el backend |
+| 14 | Realizar pruebas de usabilidad del flujo completo |
+| 15 | Documentar las operaciones CRUD de tracks |
