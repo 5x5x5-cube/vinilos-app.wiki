@@ -20,7 +20,7 @@
 | 5| Crear la pantalla de detalle del artista                                   |
 | 6| Crear componente para mostrar nombre, imagen y descripción del artista                                                  |
 | 7  | Manejar errores, exepciones y UI en diferentes pantallas                            |
-| 9| Agregar pruebas unitarias                                                                         |
-| 10| Agregar pruebas de integración                            |
-| 11| Agregar prueba end to end para verificar la visualización del detalle y retorno al listado       |
+| 8| Agregar pruebas unitarias                                                                         |
+| 9| Agregar pruebas de integración                            |
+| 10| Agregar prueba end to end para verificar la visualización del detalle y retorno al listado       |
 
