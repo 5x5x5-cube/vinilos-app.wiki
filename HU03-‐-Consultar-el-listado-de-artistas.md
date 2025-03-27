@@ -21,7 +21,6 @@
 | 6  | Crear el componente `ArtistListItem` para mostrar cada artista (nombre + imagen)             |
 | 7  | Implementar la navegación hacia el detalle del artista (HU04)                                |
 | 8  | Mostrar mensaje si no se encuentran artistas                                                  |
-| 9  | Agregar indicador de carga mientras se consultan los datos                                   |
-| 10 | Manejar errores de red y mostrar mensaje amigable                                             |
-| 11 | Validar que el diseño sea responsive y soporte modo oscuro                                    |
-| 12 | Agregar prueba unitaria o de integración para el `ArtistListViewModel`                       |
+| 9 | Agregar prueba unitaria para el `ArtistListViewModel`                       |
+| 10 | Agregar prueba de integración para el `ArtistListViewModel`                       |
+| 11 | Agregar prueba end to end `ArtistListViewModel`                       |
