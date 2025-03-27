@@ -17,13 +17,10 @@
 | 2  | Crear el servicio y definir el método para obtener el artista por ID    |
 | 3  | Implementar el repository para conectar el servicio con la lógica de negocio                     |
 | 4  | Crear el ViewModel para consultar el artista y exponer los datos a la UI                         |
-| 5  | Manejar estados de carga, éxito y error en el ViewModel                                           |
-| 6  | Crear la pantalla de detalle del artista                                   |
-| 7  | Mostrar nombre, imagen y descripción del artista                                                  |
-| 8  | Permitir volver al listado de artistas (HU03) mediante navegación o botón                         |
-| 9  | Mostrar mensaje si ocurre un error al cargar el detalle del artista                              |
-| 10 | Validar que la UI funcione correctamente en diferentes tamaños de pantalla                       |
-| 11 | Agregar pruebas unitarias                                                                         |
-| 12 | Agregar pruebas de integración (ViewModel + Repository + Service)                                |
-| 13 | Agregar prueba end to end para verificar la visualización del detalle y retorno al listado       |
+| 5| Crear la pantalla de detalle del artista                                   |
+| 6| Crear componente para mostrar nombre, imagen y descripción del artista                                                  |
+| 7  | Manejar errores, exepciones y UI en diferentes pantallas                            |
+| 9| Agregar pruebas unitarias                                                                         |
+| 10| Agregar pruebas de integración                            |
+| 11| Agregar prueba end to end para verificar la visualización del detalle y retorno al listado       |
 
