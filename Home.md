@@ -1,5 +1,12 @@
 # Vinilos-app wiki!
 
+## Integrantes del equipo
+| Nombre             | Correo                        |
+|--------------------|-------------------------------|
+| Andrés Romero      | a.romerop2@uniandes.edu.co   |
+| Fabrizio Cucina    | f.cucina@uniandes.edu.co     |
+| Andrés Peña        | ae.pena@uniandes.edu.co      |  
+| Ronald Carrascal   | r.carrascalc@uniandes.edu.co | 
 ## Normas del Equipo
 
 ### Horario de Reunión  
