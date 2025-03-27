@@ -21,9 +21,8 @@
 | 5  | Crear la pantalla de la lista de artistas                              |
 | 6  | Crear el componente para visualizar a cada artista     |
 | 7  | Conectar el evento de clic al detalle del artista (navegación hacia HU04)                 |
-| 8| Manejar errores y mostrar mensaje informativo si la API falla                             |
-| 9| Validar que la UI funcione correctamente en diferentes tamaños de pantalla  |
-| 10| Agregar pruebas unitarias                                        |
-| 11| Agregar pruebas de integración (ViewModel + Repository + Service)        |
-| 12| Agregar prueba end to end para verificar la carga y navegación desde la UI                |
+| 8| Manejar errores, exepciones y UI en diferenentes pantallas                    |
+| 9| Agregar pruebas unitarias                                        |
+| 10| Agregar pruebas de integración (ViewModel + Repository + Service)        |
+| 11| Agregar prueba end to end para verificar la carga y navegación desde la UI                |
 
