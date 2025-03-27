@@ -11,16 +11,21 @@
 
 ### Tareas
 
-| #  | Tareas                                                                                       |
-|----|----------------------------------------------------------------------------------------------|
-| 1  | Definir el modelo de datos `PerformerDTO`                                                    |
-| 2  | Crear la interfaz `PerformerService` con Retrofit (`GET /performers`)                        |
-| 3  | Implementar la clase `PerformerRepository`                                                   |
-| 4  | Crear el `ArtistListViewModel` y manejar estados (loading, éxito, error)                     |
-| 5  | Diseñar el componente de pantalla `ArtistListScreen` en Jetpack Compose                      |
-| 6  | Crear el componente `ArtistListItem` para mostrar cada artista (nombre + imagen)             |
-| 7  | Implementar la navegación hacia el detalle del artista (HU04)                                |
-| 8  | Mostrar mensaje si no se encuentran artistas                                                  |
-| 9 | Agregar prueba unitaria para el `ArtistListViewModel`                       |
-| 10 | Agregar prueba de integración para el `ArtistListViewModel`                       |
-| 11 | Agregar prueba end to end `ArtistListViewModel`                       |
+
+| #  | Tarea                                                                                      |
+|----|---------------------------------------------------------------------------------------------|
+| 1  | Crear el modelo de datos del artista                                                |
+| 2  | Crear el servicio y definir el obtener los artistas        |
+| 3  | Implementar el repository para conectar el servicio                 |
+| 4  | Crear el ViewModel para consultar y exponer los datos a la UI                    |
+| 5  | Manejar estados de carga, éxito y error en el ViewModel                                   |
+| 6  | Crear la pantalla de la lista de artistas usando Jetpack Compose                               |
+| 7  | Implementar el componente para visualizar a cada artista     |
+| 8  | Conectar el evento de clic al detalle del artista (navegación hacia HU04)                 |
+| 9  | Mostrar mensaje si no se encuentran artistas                                               |
+| 11 | Manejar errores y mostrar mensaje informativo si la API falla                             |
+| 12 | Validar que la UI funcione correctamente en diferentes tamaños de pantalla  |
+| 13 | Agregar pruebas unitarias                                        |
+| 14 | Agregar pruebas de integración (ViewModel + Repository + Service)        |
+| 15 | Agregar prueba end to end para verificar la carga y navegación desde la UI                |
+
