@@ -2,7 +2,7 @@
 
 | Campo                  | Detalle                                                                 |
 |------------------------|-------------------------------------------------------------------------|
-| **ID**                 | HU-03                                                                   |
+| **ID**| HU-03                                                                   |
 | **Título**             | Consultar el listado de artistas                                          |
 | **Resumen**               | Como usuario visitante quiero ver el listado de artistas para escoger los que mas me interesan                                                    |
 | **Criterios de Aceptación** | 1. [Criterio 1] <br> 2. [Criterio 2] <br> 3. [Criterio 3]                |
