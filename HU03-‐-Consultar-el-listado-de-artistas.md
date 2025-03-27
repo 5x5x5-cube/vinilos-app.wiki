@@ -19,8 +19,8 @@
 | 3  | Implementar el repository para conectar el servicio                 |
 | 4  | Crear el ViewModel para consultar y exponer los datos a la UI                    |
 | 5  | Manejar estados de carga, éxito y error en el ViewModel                                   |
-| 6  | Crear la pantalla de la lista de artistas usando Jetpack Compose                               |
-| 7  | Implementar el componente para visualizar a cada artista     |
+| 6  | Crear la pantalla de la lista de artistas                              |
+| 7  | Crear el componente para visualizar a cada artista     |
 | 8  | Conectar el evento de clic al detalle del artista (navegación hacia HU04)                 |
 | 9  | Mostrar mensaje si no se encuentran artistas                                               |
 | 10| Manejar errores y mostrar mensaje informativo si la API falla                             |
