@@ -10,18 +10,7 @@
 Tareas
 | # | Tarea |
 |----|---------------------------------------------------------------------------------------------|
-| 1 | Crear el modelo de datos Track para la app móvil |
-| 2 | Implementar el servicio para comunicación con los endpoints de tracks |
-| 3 | Crear el ViewModel para manejar la lógica de tracks |
-| 4 | Diseñar e implementar el formulario de creación de tracks |
-| 5 | Implementar la validación del formato de duración |
-| 6 | Crear la vista de listado de tracks por álbum |
-| 7 | Implementar la funcionalidad de edición de tracks |
-| 8 | Implementar la funcionalidad de eliminación de tracks |
-| 9 | Agregar confirmación antes de eliminar tracks |
-| 10 | Implementar el manejo de errores y mensajes de feedback |
-| 11 | Crear la navegación entre álbum y sus tracks |
-| 12 | Agregar pruebas unitarias para validaciones de tracks |
-| 13 | Agregar pruebas de integración con el backend |
-| 14 | Realizar pruebas de usabilidad del flujo completo |
-| 15 | Documentar las operaciones CRUD de tracks |
+| 1 | Diseño de UI |
+| 2 | Implementar lógica de negocio en formulario |
+| 3 | Integración con backend y manejo de errores |
+| 4 | Pruebas unitarias |
