@@ -15,7 +15,7 @@
 | #  | Tarea                                                                                      |
 |----|---------------------------------------------------------------------------------------------|
 | 1  | Crear el modelo de datos del artista                                                |
-| 2  | Crear el servicio y definir el obtener los artistas        |
+| 2  | Crear el servicio y definir el método para obtener los artistas      |
 | 3  | Implementar el repository para conectar el servicio                 |
 | 4  | Crear el ViewModel para consultar y exponer los datos a la UI                    |
 | 5  | Manejar estados de carga, éxito y error en el ViewModel                                   |
