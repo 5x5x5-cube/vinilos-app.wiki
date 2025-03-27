@@ -8,3 +8,5 @@
 | HU04      |Consultar la informacion detallada de un artista   | Como usuario visitante quiero ver el detalle de un artistapara ampliar informacion sobre el            | || |
 | HU05      | Consultar listado de coleccionista   | Como usuario visitante quiero ver el listado de coleccionistas para seleccionar el que mas me interese            | rcarrascalc|| |
 | HU06      | Consultar la informacion detallada de coleccionista   | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales       | rcarrascalc|| |
+| HU07      | Crear un album  | Como coleccionista quiero agregar un album al listado       | || |
+| HU08      | Asociar tracks con un album | Como coleccionista quiero agregar tracks a un album para actualizar el catalogo       | || |
