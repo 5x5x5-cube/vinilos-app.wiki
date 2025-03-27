@@ -18,14 +18,13 @@
 | 2  | Crear el servicio y definir el método para obtener los artistas      |
 | 3  | Implementar el repository para conectar el servicio                 |
 | 4  | Crear el ViewModel para consultar y exponer los datos a la UI                    |
-| 5  | Manejar estados de carga, éxito y error en el ViewModel                                   |
-| 6  | Crear la pantalla de la lista de artistas                              |
-| 7  | Crear el componente para visualizar a cada artista     |
-| 8  | Conectar el evento de clic al detalle del artista (navegación hacia HU04)                 |
-| 9  | Mostrar mensaje si no se encuentran artistas                                               |
-| 10| Manejar errores y mostrar mensaje informativo si la API falla                             |
-| 11| Validar que la UI funcione correctamente en diferentes tamaños de pantalla  |
-| 12 | Agregar pruebas unitarias                                        |
-| 13| Agregar pruebas de integración (ViewModel + Repository + Service)        |
-| 14| Agregar prueba end to end para verificar la carga y navegación desde la UI                |
+| 5  | Crear la pantalla de la lista de artistas                              |
+| 6  | Crear el componente para visualizar a cada artista     |
+| 7  | Conectar el evento de clic al detalle del artista (navegación hacia HU04)                 |
+| 8  | Mostrar mensaje si no se encuentran artistas                                               |
+| 9| Manejar errores y mostrar mensaje informativo si la API falla                             |
+| 10| Validar que la UI funcione correctamente en diferentes tamaños de pantalla  |
+| 11| Agregar pruebas unitarias                                        |
+| 12| Agregar pruebas de integración (ViewModel + Repository + Service)        |
+| 13| Agregar prueba end to end para verificar la carga y navegación desde la UI                |
 
