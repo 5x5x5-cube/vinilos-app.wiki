@@ -7,7 +7,7 @@
 | **Resumen**               | Como usuario visitante quiero ver el detalle de un artista para ampliar información sobre el                                                 |
 | **Criterios de Aceptación** | 1. El detalle debe mostrar el nombre, foto y descripción del artista. <br> 2. Si el artista no existe o hay un error en la carga, se debe mostrar un mensaje informativo. <br> 3. La vista debe ser responsive para móviles. <br> 4. Debe existir un botón o acción para volver al listado de artistas.  |
 | **Flujo Principal**    | 1. El usuario toca un artista desde el listado. <br> 2. Se navega a la vista de detalle. <br> 3. Se muestra el nombre, imagen y descripción del artista. <br> 4. El usuario puede volver al listado.                        |
-| **Diseño/UI**          | ![image](https://github.com/user-attachments/assets/229c5c2d-f06f-408c-99f4-c2b878529836)                          |
+| **Diseño/UI**          |![image](https://github.com/user-attachments/assets/697c0bd9-b855-419d-b0ba-9c0fb2325e21)                     |
 
 ### Tareas
 
