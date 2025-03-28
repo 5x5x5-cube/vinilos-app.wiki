@@ -21,10 +21,10 @@
 
 | #  | Tarea                                                                                      |
 |----|---------------------------------------------------------------------------------------------|
-| 1  |   Implementar la conexión con la API REST para obtener los detalles de un álbum específico.                       |
-| 2  |         Diseñar la interfaz de usuario para la pantalla de detalle del álbum según el diseño UX/UI definido en el Sprint 0.       |
-| 3  |      Implementar la funcionalidad del botón de regreso al catálogo de álbumes.      |
-| 4  |            Manejo de errores y mensajes en caso de fallo en la carga de datos.                      |
+| 1  |   Conectar API para obtener detalles de álbum                       |
+| 2  |         Diseñar UI de detalle de álbum       |
+| 3  |      Implementar botón de regreso al catálogo de álbumes.      |
+| 4  |            Manejo de errores en carga de datos                  |
 | 5 |               Pruebas unitarias                         |
 
 
