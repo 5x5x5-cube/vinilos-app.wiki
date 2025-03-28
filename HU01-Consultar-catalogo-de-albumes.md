@@ -26,8 +26,9 @@
 |----|---------------------------------------------------------------------------------------------|
 | 1  |  Configurar Android Studio y crear el proyecto en Kotlin.                                       |
 | 2  |      Implementar conexión con la API REST para obtener la lista de álbumes.          |
-| 3  |     Mostrar los álbumes en una lista usando RecyclerView o LazyColumn.       |
-| 4  |  Implementar la navegación a la pantalla de detalles.                  |
-| 5 |               Manejo de errores y mensajes en caso de fallo en la carga de datos.                         |
-| 6 |  Pruebas básicas para validar la carga y navegación.   |
+| 3 | Diseñar la interfaz de usuario para la lista de álbumes siguiendo el diseño UX/UI definido en el Sprint 0. |
+| 4  |  Mostrar los álbumes en una lista usando RecyclerView o LazyColumn.       |
+| 5  |  Implementar la navegación a la pantalla de detalle del álbum al hacer clic en un álbum.  |
+| 6 |  Manejo de errores y mensajes en caso de fallo en la carga de datos.   |
+| 7 |  Pruebas unitarias.   |
 
