@@ -11,7 +11,12 @@
 | | Debe haber un indicador de carga mientras se obtienen los datos de la API. |
 | | En caso de error en la carga del catálogo, debe mostrarse un mensaje de error claro. |
 | | Al seleccionar un álbum, el usuario debe ser redirigido a la pantalla de detalles del álbum (HU02). |
-| **Flujo Principal**    |                              |
+| **Flujo Principal**    | 1. El usuario abre la aplicación. |
+| | 2. La aplicación muestra el catálogo de álbumes. |
+| | 3. Si la carga es exitosa, se muestra la lista de álbumes con su nombre y artista principal. |
+| | 4. Si hay un error en la carga, se muestra un mensaje de error. |
+| | 5. El usuario puede desplazarse por la lista y seleccionar un álbum. |
+| | 6. Al seleccionar un álbum, el usuario es dirigido a la pantalla de detalles (HU02). |
 | **Diseño/UI**          | [Enlace al mockup o decir “No aplica”]                                  |
 
 ### Tareas
@@ -19,11 +24,10 @@
 
 | #  | Tarea                                                                                      |
 |----|---------------------------------------------------------------------------------------------|
-| 1  |                                         |
-| 2  |                |
-| 3  |            |
-| 4  |                                  |
-| 5 |                                        |
-| 6 |     |
-| 7 |              |
+| 1  |  Configurar Android Studio y crear el proyecto en Kotlin.                                       |
+| 2  |      Implementar conexión con la API REST para obtener la lista de álbumes.          |
+| 3  |     Mostrar los álbumes en una lista usando RecyclerView o LazyColumn.       |
+| 4  |  Implementar la navegación a la pantalla de detalles.                  |
+| 5 |               Manejo de errores y mensajes en caso de fallo en la carga de datos.                         |
+| 6 |  Pruebas básicas para validar la carga y navegación.   |
 
