@@ -10,3 +10,7 @@
 | HU06      | [Consultar la informacion detallada de coleccionista](HU06-Consultar-la-informacion-detallada-de-coleccionista)   | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales       | rcarrascalc| 3 | 3 |
 | HU07      | [Crear un album](HU07-‐-Crear-un-Album)  | Como coleccionista quiero agregar un album al listado       | Andrés Peña | 4 | 3 |
 | HU08      | [Asociar tracks con un album](HU08-‐-Asociar-tracks-con-un-album) | Como coleccionista quiero agregar tracks a un album para actualizar el catalogo       | Andrés Peña | 4 | 3 |
+
+## Diseño UI
+
+[Enlace a Figma](https://www.figma.com/design/7PKKHmaVSn0SaEdk6FEWQB/Vinilos-App?node-id=0-1&p=f&t=TGyPNkdUz1k0OxVS-0)
