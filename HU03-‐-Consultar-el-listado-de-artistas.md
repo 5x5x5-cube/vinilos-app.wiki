@@ -7,7 +7,7 @@
 | **Resumen**               | Como usuario visitante quiero ver el listado de artistas para escoger los que mas me interesan                                                    |
 | **Criterios de Aceptación** | 1. El listado debe mostrar el nombre y foto de cada artista. <br> 2. El listado debe estar ordenado alfabéticamente por defecto. <br> 3. El usuario debe poder hacer scroll para ver más artistas. <br> 4. El diseño debe adaptarse a diferentes tamaños de pantalla. <br> 5. Si no hay artistas disponibles, se debe mostrar un mensaje “No se encontraron artistas”. <br> 6. Al tocar un artista, debe redirigir a su vista de información detallada (HU04). |
 | **Flujo Principal**    | 1. El usuario abre la app. <br> 2. Navega a la sección de artistas. <br> 3. Visualiza la lista de artistas disponibles. <br> 4. Toca un artista para ver más información.                             |
-| **Diseño/UI**          | ![image](https://github.com/user-attachments/assets/1cf98fd1-6672-47fe-8bdf-6ef14f278b4c)                                |
+| **Diseño/UI**          | ![image](https://github.com/user-attachments/assets/81cdf5ac-2222-4573-ad4f-ac9dd15968d0)                             |
 
 ### Tareas
 
