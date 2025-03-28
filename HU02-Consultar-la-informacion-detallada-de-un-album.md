@@ -11,7 +11,7 @@
 | | 4. Debe haber un botón para volver al catálogo de álbumes. |
 | **Flujo Principal**    |          1. El usuario selecciona un álbum desde el catálogo (HU01).|
 | | 2. La aplicación muestra la pantalla de detalles del álbum.|
-| | 3. Si la carga es exitosa, se muestra la información del álbum (nombre, artista y año).|
+| | 3. Si la carga es exitosa, se muestra la información del álbum (nombre, portada, fecha de lanzamiento, descripción, género y sello discográfico).|
 | | 4. Si hay un error en la carga, se muestra un mensaje de error.|
 | | 5. El usuario puede regresar al catálogo tocando un botón de "Volver".                    |
 | **Diseño/UI**          | [Enlace al mockup o decir “No aplica”]                                  |
