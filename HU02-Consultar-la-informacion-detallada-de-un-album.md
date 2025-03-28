@@ -5,7 +5,7 @@
 | **ID**| HU02                                                                   |
 | **Título**             | Consultar la información detallada de un álbum                                       |
 | **Resumen**               | Como usuario visitante quiero ver el detalle de un álbum para ampliar información sobre él.  |
-| **Criterios de Aceptación** | 1. La aplicación debe mostrar el nombre, artista y año del álbum seleccionado.|
+| **Criterios de Aceptación** | 1. La aplicación debe mostrar el nombre, portada, fecha de lanzamiento, descripción, genero y sello discográfico.|
 | | 2. La información debe obtenerse de la API REST.|
 | | 3. Si hay un error al obtener los datos, se debe mostrar un mensaje genérico de error.|
 | | 4. Debe haber un botón para volver al catálogo de álbumes. |
