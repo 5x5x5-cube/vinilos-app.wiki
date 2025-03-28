@@ -5,8 +5,15 @@
 | **ID**| HU02                                                                   |
 | **Título**             | Consultar la información detallada de un álbum                                       |
 | **Resumen**               | Como usuario visitante quiero ver el detalle de un álbum para ampliar información sobre él.  |
-| **Criterios de Aceptación** |  |
-| **Flujo Principal**    |                              |
+| **Criterios de Aceptación** | 1. La aplicación debe mostrar el nombre, artista y año del álbum seleccionado.|
+| | 2. La información debe obtenerse de la API REST.|
+| | 3. Si hay un error al obtener los datos, se debe mostrar un mensaje genérico de error.|
+| | 4. Debe haber un botón para volver al catálogo de álbumes. |
+| **Flujo Principal**    |          1. El usuario selecciona un álbum desde el catálogo (HU01).|
+| | 2. La aplicación muestra la pantalla de detalles del álbum.|
+| | 3. Si la carga es exitosa, se muestra la información del álbum (nombre, artista y año).|
+| | 4. Si hay un error en la carga, se muestra un mensaje de error.|
+| | 5. El usuario puede regresar al catálogo tocando un botón de "Volver".                    |
 | **Diseño/UI**          | [Enlace al mockup o decir “No aplica”]                                  |
 
 ### Tareas
@@ -14,11 +21,10 @@
 
 | #  | Tarea                                                                                      |
 |----|---------------------------------------------------------------------------------------------|
-| 1  |                                         |
-| 2  |                |
-| 3  |            |
-| 4  |                                  |
-| 5 |                                        |
-| 6 |     |
-| 7 |              |
+| 1  |                 Obtener los detalles del álbum desde la API REST.                        |
+| 2  |         Mostrar la información en una pantalla sencilla.       |
+| 3  |      Implementar el botón de "Volver" para regresar al catálogo.      |
+| 4  |            Manejo de errores y mensajes en caso de fallo en la carga de datos.                      |
+| 5 |               Pruebas básicas para validar la carga y navegación.                         |
+
 
