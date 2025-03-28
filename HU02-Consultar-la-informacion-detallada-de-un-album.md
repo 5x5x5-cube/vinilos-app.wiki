@@ -21,10 +21,10 @@
 
 | #  | Tarea                                                                                      |
 |----|---------------------------------------------------------------------------------------------|
-| 1  |                 Obtener los detalles del álbum desde la API REST.                        |
-| 2  |         Mostrar la información en una pantalla sencilla.       |
-| 3  |      Implementar el botón de "Volver" para regresar al catálogo.      |
+| 1  |   Implementar la conexión con la API REST para obtener los detalles de un álbum específico.                       |
+| 2  |         Diseñar la interfaz de usuario para la pantalla de detalle del álbum según el diseño UX/UI definido en el Sprint 0.       |
+| 3  |      Implementar la funcionalidad del botón de regreso al catálogo de álbumes.      |
 | 4  |            Manejo de errores y mensajes en caso de fallo en la carga de datos.                      |
-| 5 |               Pruebas básicas para validar la carga y navegación.                         |
+| 5 |               Pruebas unitarias                         |
 
 
