@@ -13,4 +13,4 @@
 
 ## Diseño UI
 
-[Enlace a Figma](https://www.figma.com/design/7PKKHmaVSn0SaEdk6FEWQB/Vinilos-App?node-id=0-1&p=f&t=TGyPNkdUz1k0OxVS-0)
+[Enlace a Figma](https://www.figma.com/design/7PKKHmaVSn0SaEdk6FEWQB/Vinilos-App?node-id=0-1&t=aGcFAQtZTtS5FMBu-1)
