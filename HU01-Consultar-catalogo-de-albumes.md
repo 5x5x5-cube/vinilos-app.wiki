@@ -17,7 +17,7 @@
 | | 4. Si hay un error en la carga, se muestra un mensaje de error. |
 | | 5. El usuario puede desplazarse por la lista y seleccionar un álbum. |
 | | 6. Al seleccionar un álbum, el usuario es dirigido a la pantalla de detalles (HU02). |
-| **Diseño/UI**          | [Enlace al mockup o decir “No aplica”]                                  |
+| **Diseño/UI**          | <img width="129" alt="image" src="https://github.com/user-attachments/assets/069c01ce-62d7-4f96-9870-1dad5a32fdc4" />                                 |
 
 ### Tareas
 
