@@ -1,6 +1,7 @@
 ## Semana 3
 
-### [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/ETDu6iwbx0REgeV-R2tRt4UB4tjraq_B5ak5UmDQyLeW_w?e=Rl8zbT)
+### [Estrategia Pruebas](https://github.com/user-attachments/files/19897226/Estrategia.Pruebas.pdf)
+
 ### [Documento de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/ESZfz_0FD41FmYJSeJ835YgBb5P_SXqICqGjbwuvc0wWVw?e=bcxuTJ)
 ### [Retrospectiva Inception W3](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/ERESD1ODVK9Np7A3-oPrI_cBGFXkgg3W6VWPPoYrUdSYqQ?e=daOmCp)
 ### [Reunión de equipo W3](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EdsS2z3YwZ5AgVc5r34nNaoBp-oYo0OJ5fBt4005-GC32A?e=c9ANMM)
