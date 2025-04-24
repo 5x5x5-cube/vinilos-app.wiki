@@ -7,7 +7,7 @@
 
 ## Semana 4
 
-### [Reunión de equipo W4]()
+### [Reunión de equipo W4](https://uniandes-my.sharepoint.com/:b:/r/personal/ae_pena_uniandes_edu_co/Documents/Ingenier%C3%ADa%20de%20Software%20para%20Aplicaciones%20M%C3%B3viles/Semana%204/Bit%C3%A1cora%20-%20Semana%204.pdf?csf=1&web=1&e=noJcNB)
 
 
 ### APK
