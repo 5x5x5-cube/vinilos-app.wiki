@@ -11,11 +11,13 @@
 ### [Reunión de equipo W4](https://uniandes-my.sharepoint.com/:b:/r/personal/ae_pena_uniandes_edu_co/Documents/Ingenier%C3%ADa%20de%20Software%20para%20Aplicaciones%20M%C3%B3viles/Semana%204/Bit%C3%A1cora%20-%20Semana%204.pdf?csf=1&web=1&e=noJcNB)
 
 
-### Release
+## Releases
 La entrega del Sprint 1 se encuentra en la rama `main`. Adicionalmente, se han creado tags y releases asociados a cada entrega. Cada release tiene adjunto un apk para su prueba en dispositivo
-- https://github.com/5x5x5-cube/vinilos-app/releases/tag/V1.0.1
-  Este release fue generado para la entrega de la semana 2 del Sprint 1, con los ajustes solicitados en la revisión.
+- Release V1.0.1
+  - https://github.com/5x5x5-cube/vinilos-app/releases/tag/V1.0.1
+  - Este release fue generado para la entrega de la semana 2 del Sprint 1, con los ajustes solicitados en la revisión.
 
-- https://github.com/5x5x5-cube/vinilos-app/releases/tag/V1.0.0
-  Este release fue generado para la entrega de la semana 1 del Sprint 1.
+- Release V1.0.0
+  - https://github.com/5x5x5-cube/vinilos-app/releases/tag/V1.0.0
+  - Este release fue generado para la entrega de la semana 1 del Sprint 1.
 
