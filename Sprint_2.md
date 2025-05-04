@@ -5,3 +5,9 @@
 ### [Documento de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/ESZfz_0FD41FmYJSeJ835YgBb5P_SXqICqGjbwuvc0wWVw?e=bcxuTJ)
 ### [Retrospectiva y reflexión W5](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/Ea5F20ZGkn5EgQnLgaJXyR0Bi_2dxHUNtzWlb1Ag5WYuhA?e=SJK0UL)
 ### [Reunión de equipo W5](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EWHWA9kcAhhHpGpkODAQK9IBbS3CP92Mgyk6JQKUbFasbg?e=2Acqb4)
+
+## Releases
+La entrega del Sprint 2 se encuentra en la rama `main`. Adicionalmente, se han creado tags y releases asociados a cada entrega. Cada release tiene adjunto un apk para su prueba en dispositivo
+- Release V2.0.0
+  - https://github.com/5x5x5-cube/vinilos-app/releases/tag/V2.0.0
+  - Este release fue generado para la entrega de la semana 1 del Sprint 1.
