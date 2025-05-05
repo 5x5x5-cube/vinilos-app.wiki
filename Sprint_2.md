@@ -1,10 +1,12 @@
 ## Semana 5
 
-### [Estrategia Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/ERCIt2B-vwRNpdg1P6KjmsoBN4d97BdmH52vj_i3bMk2tg?e=2BBDP8)
+### [Estrategia Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EZFpRmMtloBGr_vla57EvVoBVRvfZCplKDXweYConNJFKw?e=06y8v7)
 
 ### [Documento de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/ESZfz_0FD41FmYJSeJ835YgBb5P_SXqICqGjbwuvc0wWVw?e=bcxuTJ)
 ### [Retrospectiva y reflexión W5](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/Ea5F20ZGkn5EgQnLgaJXyR0Bi_2dxHUNtzWlb1Ag5WYuhA?e=SJK0UL)
 ### [Reunión de equipo W5](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EWHWA9kcAhhHpGpkODAQK9IBbS3CP92Mgyk6JQKUbFasbg?e=2Acqb4)
+
+### [Reporte de perfilamiento de la app](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/ET9G9CxC4S9Aj4dAbAhPAeEBcsCKUNHrSXAm6i2cwk6HBQ?e=5nydtl)
 
 ## Releases
 La entrega del Sprint 2 se encuentra en la rama `main`. Adicionalmente, se han creado tags y releases asociados a cada entrega. Cada release tiene adjunto un apk para su prueba en dispositivo
