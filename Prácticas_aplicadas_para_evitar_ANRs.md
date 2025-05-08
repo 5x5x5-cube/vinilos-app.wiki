@@ -52,5 +52,3 @@ try {
     _eventNetworkError.value = true
 }
 ```
-
----
