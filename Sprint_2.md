@@ -8,6 +8,10 @@
 
 ### [Reporte de perfilamiento de la app](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/ET9G9CxC4S9Aj4dAbAhPAeEBcsCKUNHrSXAm6i2cwk6HBQ?e=5nydtl)
 
+## Semana 6
+
+### [Prácticas aplicadas para evitar ANRs](Prácticas_aplicadas_para_evitar_ANRs)
+
 ## Releases
 La entrega del Sprint 2 se encuentra en la rama `main`. Adicionalmente, se han creado tags y releases asociados a cada entrega. Cada release tiene adjunto un apk para su prueba en dispositivo
 - Release V2.0.0
