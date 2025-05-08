@@ -10,7 +10,7 @@
 
 ## Semana 6
 
-### [Reunión de equipo W6](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EdYqYQE_bCJKgV8rY4p9pZUBxVsg0v2hDLntoMF3X9CteQ?e=XfACPN)
+### [Reunión de equipo W6](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EdYqYQE_bCJKgV8rY4p9pZUBxVsg0v2hDLntoMF3X9CteQ)
 ### [Prácticas aplicadas para evitar ANRs](Prácticas_aplicadas_para_evitar_ANRs)
 
 ## Releases
