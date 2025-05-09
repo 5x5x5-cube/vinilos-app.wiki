@@ -17,3 +17,6 @@ La entrega del Sprint 2 se encuentra en la rama `main`. Adicionalmente, se han c
 - Release V2.0.0
   - https://github.com/5x5x5-cube/vinilos-app/releases/tag/V2.0.0
   - Este release fue generado para la entrega de la semana 1 del Sprint 2.
+- Release V2.0.1
+  - https://github.com/5x5x5-cube/vinilos-app/releases/tag/V2.0.1
+  - Este release fue generado para la entrega de la semana 2 del Sprint 2.
