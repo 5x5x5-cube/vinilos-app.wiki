@@ -2,7 +2,7 @@
 
 ### [Reunión de equipo W5](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EWHWA9kcAhhHpGpkODAQK9IBbS3CP92Mgyk6JQKUbFasbg)
 ### [Retrospectiva y reflexión W5](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/Ea5F20ZGkn5EgQnLgaJXyR0Bi_2dxHUNtzWlb1Ag5WYuhA?e=SJK0UL)
-### [Estrategia Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EZFpRmMtloBGr_vla57EvVoBVRvfZCplKDXweYConNJFKw?e=06y8v7)
+### [Estrategia Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EZ7UfPXHBIhLoY-sDh_iSUIBKlGs5WJ4F4IskKnQwlqIYg)
 
 ### [Documento de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/ESZfz_0FD41FmYJSeJ835YgBb5P_SXqICqGjbwuvc0wWVw?e=bcxuTJ)
 ### [Reporte de perfilamiento de la app](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/ET9G9CxC4S9Aj4dAbAhPAeEBcsCKUNHrSXAm6i2cwk6HBQ?e=5nydtl)
