@@ -1,15 +1,6 @@
 Se realizo llamado a DB interna dependiendo de la conectividad a internet, se hará llamado hacia el API
 
-`suspend fun getAlbums(): List<Album> {
-        var cached = albumDao.getAlbums()
-        return if (cached.isNullOrEmpty()) {
-            val cm =
-                application.baseContext.getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
-            if (cm.activeNetworkInfo?.type != ConnectivityManager.TYPE_WIFI && cm.activeNetworkInfo?.type != ConnectivityManager.TYPE_MOBILE) {
-                emptyList()
-            } else NetworkServiceAdapter.getInstance(application).getAlbums()
-        } else cached
-    }`
+![image](https://github.com/user-attachments/assets/ba7d9cdf-a0e5-4bd1-ab09-a359f3f1e688)
 
 Esta es las optimizaciones sugeridas por lint Las verificaciones de análisis estático del código son las siguientes:
 
