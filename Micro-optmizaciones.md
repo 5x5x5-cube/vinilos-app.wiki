@@ -40,8 +40,11 @@ Se ejecuto Lint  y estos fueron los resultados:
 Reporte:
 
 Se borraron los archivos que ya no eran utilizados en la app.
+
 Se borraron fragmentos, ya que no seran usados en nuestra app
+
 Se removieron imports que ya no son usados en la app.
+
 Se actualizaron dependencias a sus versiones mas optimizadas
 
 
