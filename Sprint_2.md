@@ -11,6 +11,7 @@
 
 ### [Reunión de equipo W6](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EdYqYQE_bCJKgV8rY4p9pZUBxVsg0v2hDLntoMF3X9CteQ)
 ### [Prácticas aplicadas para evitar ANRs](Prácticas_aplicadas_para_evitar_ANRs)
+### [Microoptmizaciones](Microoptmizaciones)
 
 ## Releases
 La entrega del Sprint 2 se encuentra en la rama `main`. Adicionalmente, se han creado tags y releases asociados a cada entrega. Cada release tiene adjunto un apk para su prueba en dispositivo
