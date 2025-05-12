@@ -1,29 +1,67 @@
 ## Buenas prácticas aplicadas para consumo de memoria
 
-Durante el desarrollo en el Sprint 2, se implementaron diversas buenas prácticas enfocadas en garantizar un uso eficiente de la memoria, evitando fugas y asegurando un rendimiento estable en dispositivos con recursos limitados. A continuación se describen las principales:
+Durante el desarrollo en el Sprint 2 del proyecto *Vinilos App*, se aplicaron diversas buenas prácticas enfocadas en optimizar el consumo de memoria, evitando fugas, cargas innecesarias en el heap y garantizando fluidez en dispositivos con recursos limitados. A continuación, se describen las principales implementadas:
 
-### 1. Uso de ViewModel para preservar datos entre recomposiciones
+### 1. Uso de ViewModel y LiveData para gestión eficiente del estado
 
-Se emplearon clases que extienden de AndroidViewModel para almacenar y gestionar el estado de cada pantalla. Esto evita la recreación innecesaria de datos en cada recomposición de Compose, reduciendo el uso de memoria en tiempo de ejecución.
+Se utilizaron clases que extienden `AndroidViewModel`, como `AlbumViewModel.kt`, para mantener los datos persistentes entre recomposiciones y ciclos de vida. Esta estrategia evita la recarga innecesaria de datos, reduciendo el uso de memoria durante la navegación o cambios en la UI. El estado es observado desde la UI con `observeAsState()`.
 
-Ejemplo: AlbumViewModel.kt, PerformerViewModel.kt, CollectorViewModel.kt
+**Ejemplo:**
 
-### 2. Aplicación de LiveData + observeAsState() en lugar de recargas constantes
-Se utilizó LiveData en combinación con observeAsState() en Jetpack Compose para observar los cambios sin forzar recargas pesadas o innecesarias de la UI, lo cual evita el consumo excesivo de recursos y asegura una actualización eficiente.
+```kotlin
+val albums by albumViewModel.albums.observeAsState(initial = emptyList())
+```
 
-Ejemplo: AlbumsScreen.kt observa albumViewModel.albums
+### 2. LazyColumn para renderizado eficiente de listas
 
-### 3. Implementación de LazyColumn para listas largas
-Las listas de álbumes, artistas y coleccionistas se renderizan usando LazyColumn, lo cual asegura que solo los elementos visibles se mantengan en memoria, evitando que toda la lista sea cargada de forma inmediata.
+Las listas de álbumes, artistas y coleccionistas se renderizan mediante `LazyColumn`, componente optimizado que solo mantiene en memoria los ítems visibles. Esto reduce el impacto en la memoria frente a listas largas.
 
-Ejemplo: AlbumsScreen.kt, PerformerScreen.kt, CollectorScreen.kt
+**Ejemplo:**
 
-### 4. Carga de imágenes con AsyncImage y tamaños controlados
-Se integró la librería Coil con AsyncImage y tamaños específicos (modifier.size(48.dp)) para evitar que imágenes en alta resolución consuman más memoria de la necesaria. Esto previene saturaciones innecesarias del heap al manipular imágenes grandes.
+```kotlin
+LazyColumn(...) {
+    items(albums) { album ->
+        AlbumRow(album = album, ...)
+        Divider()
+    }
+}
+```
 
-Ejemplo: AlbumRow.kt, PerformerRow.kt, CollectorRow.kt
+### 3. Carga de imágenes optimizada con Coil y tamaños controlados
 
-### 5. Separación de lógica pesada en Dispatchers.IO
-La lógica de red (parsing de JSON y llamadas HTTP) fue desplazada a hilos de entrada/salida usando withContext(Dispatchers.IO) dentro de corrutinas, permitiendo que el hilo principal no cargue operaciones pesadas que puedan provocar picos de uso de memoria.
+Se usó `AsyncImage` de la librería Coil con tamaños explícitos (`.size(48.dp)`), evitando que imágenes de alta resolución ocupen más memoria de la necesaria.
 
-Ejemplo: AlbumDetailViewModel.kt, PerformerDetailViewModel.kt
+**Ejemplo:**
+
+```kotlin
+AsyncImage(
+    model = album.cover,
+    contentDescription = "Portada de ${album.name}",
+    modifier = Modifier.size(48.dp)
+)
+```
+
+### 4. Inicialización segura de listas en estado vacío
+
+Se inicializó el estado con listas vacías (`initial = emptyList()`), lo que evita referencias nulas o inicializaciones pesadas innecesarias.
+
+**Ejemplo:**
+
+```kotlin
+val albums by albumViewModel.albums.observeAsState(initial = emptyList())
+```
+
+### 5. Uso de corrutinas con Dispatchers.IO para tareas pesadas
+
+Las operaciones de red y parsing de JSON se ejecutan fuera del hilo principal utilizando `Dispatchers.IO`, lo cual reduce el riesgo de bloqueos, picos de memoria o congelamiento de la app.
+
+**Ejemplo:**
+
+```kotlin
+viewModelScope.launch(Dispatchers.Default) {
+    withContext(Dispatchers.IO) {
+        val data = albumsRepository.getAlbums()
+        _albums.postValue(data)
+    }
+}
+```
