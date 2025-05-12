@@ -1,6 +1,6 @@
 ## Buenas prácticas aplicadas para consumo de memoria
 
-Durante el desarrollo de la aplicación Vinilos App, se implementaron diversas buenas prácticas enfocadas en garantizar un uso eficiente de la memoria, evitando fugas y asegurando un rendimiento estable en dispositivos con recursos limitados. A continuación se describen las principales:
+Durante el desarrollo en el Sprint 2, se implementaron diversas buenas prácticas enfocadas en garantizar un uso eficiente de la memoria, evitando fugas y asegurando un rendimiento estable en dispositivos con recursos limitados. A continuación se describen las principales:
 
 ### 1. Uso de ViewModel para preservar datos entre recomposiciones
 
