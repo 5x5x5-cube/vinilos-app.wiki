@@ -11,6 +11,7 @@
 
 ### [Reunión de equipo W6](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EdYqYQE_bCJKgV8rY4p9pZUBxVsg0v2hDLntoMF3X9CteQ)
 ### [Prácticas aplicadas para evitar ANRs](Prácticas_aplicadas_para_evitar_ANRs)
+### [Prácticas aplicadas para consumo de memoria](Practicas_aplicadas_para_consumo_de_memoria)
 ### [Microoptmizaciones](https://github.com/5x5x5-cube/vinilos-app/wiki/Micro-optmizaciones)
 
 ## Releases
