@@ -1,0 +1,5 @@
+## Semana 7
+
+### [Reunión de equipo W7](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EdrwfQEXSPBAnvP1EHzD2uAB5nGIhEsYZYznioswZRr8KQ)
+### [Retrospectiva y reflexión W7](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EUQ_63wULZ9MlgxWJm3bB38B3vtrF6P7BBWa9Dtj-MA6oA)
+### [Documento de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/ESZfz_0FD41FmYJSeJ835YgBb5P_SXqICqGjbwuvc0wWVw?e=bcxuTJ)
