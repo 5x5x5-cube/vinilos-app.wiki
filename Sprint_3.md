@@ -6,4 +6,4 @@
 ### [Reporte de perfilamiento](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EWjNLS7HbJRHlvESkkzEAVwBrCtuf88Q9-OXr1wsZCiJgw)
 ### [Prácticas aplicadas para evitar ANRs](https://github.com/5x5x5-cube/vinilos-app/wiki/Pr%C3%A1cticas_aplicadas_para_evitar_ANRs)
 ### [Prácticas aplicadas para consumo de memoria](https://github.com/5x5x5-cube/vinilos-app/wiki/Practicas_aplicadas_para_consumo_de_memoria)
-### [Prácticas aplicadas para accesibilidad](Practicas_aplicadas_para_accesibilidad)
+### [Prácticas aplicadas para accesibilidad](https://github.com/5x5x5-cube/vinilos-app/wiki/Practicas-aplicadas-para-accesibilidad)
