@@ -10,3 +10,9 @@
 ### [Prácticas aplicadas para evitar ANRs](https://github.com/5x5x5-cube/vinilos-app/wiki/Pr%C3%A1cticas_aplicadas_para_evitar_ANRs)
 ### [Prácticas aplicadas para consumo de memoria](https://github.com/5x5x5-cube/vinilos-app/wiki/Practicas_aplicadas_para_consumo_de_memoria)
 ### [Prácticas aplicadas para accesibilidad](https://github.com/5x5x5-cube/vinilos-app/wiki/Practicas-aplicadas-para-accesibilidad)
+
+## Releases
+La entrega del Sprint 2 se encuentra en la rama `main`. Adicionalmente, se han creado tags y releases asociados a cada entrega. Cada release tiene adjunto un apk para su prueba en dispositivo
+- Release V3.0.0
+  - https://github.com/5x5x5-cube/vinilos-app/releases/tag/V3.0.0
+  - Este release fue generado para la entrega de la semana 1 del Sprint 3.
