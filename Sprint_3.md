@@ -11,6 +11,10 @@
 ### [Prácticas aplicadas para consumo de memoria](https://github.com/5x5x5-cube/vinilos-app/wiki/Practicas_aplicadas_para_consumo_de_memoria)
 ### [Prácticas aplicadas para accesibilidad](https://github.com/5x5x5-cube/vinilos-app/wiki/Practicas-aplicadas-para-accesibilidad)
 
+## Semana 8
+
+### [Reunión de equipo W8](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EZFZm-eFlUNHmL_zjcNSJm4BozxrMd3lCRyywGrCsiy0Vg)
+
 ## Releases
 La entrega del Sprint 2 se encuentra en la rama `main`. Adicionalmente, se han creado tags y releases asociados a cada entrega. Cada release tiene adjunto un apk para su prueba en dispositivo
 - Release V3.0.0
