@@ -7,13 +7,13 @@
 ### [Reporte de perfilamiento](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EWjNLS7HbJRHlvESkkzEAVwBrCtuf88Q9-OXr1wsZCiJgw)
 ### [Reporte de análisis de accesibilidad](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EYyHZMBl-ilJs4bJtzCZh7QBd074oDc7fVrWBUzdLK8HKw)
 ### [Microoptimizaciones](https://github.com/5x5x5-cube/vinilos-app/wiki/Micro-optmizaciones)
-### [Prácticas aplicadas para evitar ANRs](https://github.com/5x5x5-cube/vinilos-app/wiki/Pr%C3%A1cticas_aplicadas_para_evitar_ANRs)
-### [Prácticas aplicadas para consumo de memoria](https://github.com/5x5x5-cube/vinilos-app/wiki/Practicas_aplicadas_para_consumo_de_memoria)
 ### [Prácticas aplicadas para accesibilidad](https://github.com/5x5x5-cube/vinilos-app/wiki/Practicas-aplicadas-para-accesibilidad)
 
 ## Semana 8
 
 ### [Reunión de equipo W8](https://uniandes-my.sharepoint.com/:b:/g/personal/ae_pena_uniandes_edu_co/EZFZm-eFlUNHmL_zjcNSJm4BozxrMd3lCRyywGrCsiy0Vg)
+### [Prácticas aplicadas para evitar ANRs](Buenas_practicas_ANR_Sprint_3)
+### [Prácticas aplicadas para consumo de memoria](Buenas_practicas_consumo_memoria_Sprint_3)
 
 ## Releases
 La entrega del Sprint 2 se encuentra en la rama `main`. Adicionalmente, se han creado tags y releases asociados a cada entrega. Cada release tiene adjunto un apk para su prueba en dispositivo
