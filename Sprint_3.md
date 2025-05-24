@@ -21,4 +21,4 @@
 La entrega del Sprint 3 se encuentra en la rama `main`. Adicionalmente, se han creado tags y releases asociados a cada entrega. Cada release tiene adjunto un apk para su prueba en dispositivo
 - Release V3.0.0
   - https://github.com/5x5x5-cube/vinilos-app/releases/tag/V3.0.0
-  - Este release fue generado para la entrega de la semana 1 del Sprint 3.
+  - Este release fue generado para la entrega de la semana 2 del Sprint 3.
